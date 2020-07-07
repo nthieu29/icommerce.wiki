@@ -11,7 +11,10 @@
      - Access Token URL: https://dev-773085.okta.com/oauth2/default/v1/token
      - Client ID: 0oajcrkz7RBysKlr84x6
      - Client Secret: mxpwz_sbeVcAcKpYBv0O0u1T1_AdITHCT0oZYboQ
+     - Scope: openid
+     - State: 123456
      - Client Authentication: Send client credentials in body
+
 - Click Request Token, enter credentials (we provided 2 demo users in ```<username>: <password>``` format):
      - ```captain@avengers.com: Ic123456```
      - ```thor@avengers.com: Ic123456```
