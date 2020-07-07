@@ -1,4 +1,3 @@
-# How to configure to use iCommerce API
 - Access [iCommerce API Documentation](https://documenter.getpostman.com/view/1885209/T17J7mB1?version=latest)
 - Click "Run in Postman" to import Postman Collection to your Postman on your local machine.
 - Right click to "iCommerce" in your Collections and choose Edit. 
